@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Top 1,000 of 32,000+ teams</strong> &nbsp; · &nbsp; <strong>~0.98 public macro F0.5</strong> &nbsp; · &nbsp; <strong>72 hours</strong>
+  <strong>Top 1,000 of 32,000+ teams</strong> &nbsp; · &nbsp; <strong>0.98 public macro F0.5</strong> &nbsp; · &nbsp; <strong>72 hours</strong>
 </p>
 
 <p align="center">
@@ -50,9 +50,9 @@ The LightGBM filter cut the test workload from **97,367,233 to 8,198,175 pairs**
 
 ## What moved the leaderboard
 
-![Public macro F0.5 by submission. Baseline 0.9675, rare keys 0.971101, graph stacker 0.972976, DistilBERT 0.976471, final E5 blend 0.979038.](docs/progress.svg)
+![Public macro F0.5 by submission. Baseline 0.9675, rare keys 0.971101, graph stacker 0.972976, DistilBERT 0.976471, final E5 blend 0.98.](docs/progress.svg)
 
-Our first submission scored **0.9675**. The final E5 blend reached **0.979038** on the public leaderboard. We were in the top 500 after 48 hours and finished in the **top 1,000** at 72 hours.
+Our first submission scored **0.9675**. The final E5 blend scored **0.98 macro F0.5** on the public leaderboard. We were in the top 500 after 48 hours and finished in the **top 1,000** at 72 hours.
 
 **Why I left out the graph model.** It had the strongest local validation score, yet scored only 0.972976 publicly. Our validation sample kept all records for each sampled business but only a quarter of the distracting records. That made false matches easier to avoid locally. The simpler blend held up better on the leaderboard.
 
